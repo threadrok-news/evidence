@@ -1,0 +1,3228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Parade Postponed for First Time in Its History — ThreadRoK</title>
+    <meta name="description" content="A major storm system forced the postponement of the Rose Parade on New Year&#39;s Day, the first weather-related cancellation in the event&#39;s more than 130-year history.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg:          #0d0e14;
+            --surface:     #13141e;
+            --surface-2:   #1a1c28;
+            --card:        #161824;
+            --border:      #252840;
+            --border-soft: #1e2035;
+            --text:        #dde0f0;
+            --text-muted:  #7880a0;
+            --text-dim:    #444860;
+            --accent:      #4f9cf9;
+            --accent-dim:  #0e1f3a;
+            --brand-red:   #ef4444;
+            --v1: #4ade80; --v1-bg: #0c2a18;
+            --v2: #60a5fa; --v2-bg: #0c1e38;
+            --v3: #94a3b8; --v3-bg: #1a1f2e;
+            --v4: #9a7520; --v4-bg: #201a04;
+            --v5: #52576c; --v5-bg: #131520;
+            --bias-l:  #2563eb;
+            --bias-lc: #60a5fa;
+            --bias-c:  #6b7280;
+            --bias-rc: #f97316;
+            --bias-r:  #dc2626;
+            --bias-u:  #374151;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .brand-wordmark { font-family: "Inter", sans-serif; line-height: 1; }
+        .brand-thread {
+            color: #ffffff;
+            font-weight: 200;
+            letter-spacing: -0.5px;
+            position: relative;
+            display: inline-block;
+        }
+        .brand-thread::after {
+            content: '';
+            position: absolute;
+            bottom: 0.1em;
+            left: 0;
+            right: -3px;
+            height: 1.5px;
+            background: var(--brand-red);
+        }
+        .brand-rok {
+            color: var(--brand-red);
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -1px;
+            position: relative;
+            top: 1px;
+            margin-left: -3px;
+        }
+
+        /* ── Site header ─────────────────────────────────── */
+        .site-header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 1.5rem;
+        }
+
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.15s;
+            white-space: nowrap;
+        }
+        .back-link:hover { color: var(--accent); }
+        .back-link::before { content: "←"; }
+
+        .header-brand-sm { font-size: 1.1rem; margin-left: auto; }
+
+        /* ── Story article ───────────────────────────────── */
+        .article-wrap {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 3rem;
+        }
+
+        .story-category {
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.6rem;
+        }
+
+        .story-headline {
+            font-size: 1.75rem;
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--text);
+            margin-bottom: 0.6rem;
+        }
+
+        .story-meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem 1.25rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-soft);
+        }
+
+        .story-meta-item { font-size: 0.78rem; color: var(--text-muted); }
+        .story-meta-item strong { color: var(--text); }
+
+        .srq-inline { display: inline-flex; align-items: center; gap: 0.4rem; }
+        .srq-track-sm { width: 48px; height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
+        .srq-fill-sm { height: 100%; border-radius: 2px; background: linear-gradient(to right, #3b82f6, #4ade80); }
+
+        /* Key stat */
+        .key-stat-box {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-dim);
+            border: 1px solid #1e3a5e;
+            border-radius: 5px;
+            padding: 0.3rem 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Story brief */
+        .story-brief {
+            font-size: 1rem;
+            color: #a8adc8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid var(--brand-red);
+        }
+
+        /* Section dividers */
+        .section-title {
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--text-dim);
+            margin: 2rem 0 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border-soft); }
+
+        /* Full narration */
+        .narration-block {
+            font-size: 0.95rem;
+            color: #9097b8;
+            line-height: 1.85;
+            margin-bottom: 1rem;
+        }
+
+        /* Bias distribution */
+        .bias-section { margin-bottom: 2rem; }
+
+        .bias-bar-full {
+            display: flex;
+            height: 24px;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 0.6rem;
+        }
+
+        .bseg {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.72rem;
+            color: rgba(255,255,255,0.9);
+            padding: 0 4px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .bseg.bl  { background: var(--bias-l); }
+        .bseg.blc { background: var(--bias-lc); color: #1a3a60; }
+        .bseg.bc  { background: var(--bias-c); }
+        .bseg.brc { background: var(--bias-rc); }
+        .bseg.br  { background: var(--bias-r); }
+        .bseg.bu  { background: var(--bias-u); }
+
+        .bias-legend { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+        .bias-legend-item { display: flex; align-items: center; gap: 0.25rem; font-size: 0.74rem; color: var(--text-muted); }
+        .bias-dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; }
+
+        /* SRQ breakdown */
+        .srq-breakdown {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+        }
+
+        .srq-card {
+            background: var(--card);
+            border: 1px solid var(--border-soft);
+            border-radius: 6px;
+            padding: 0.75rem 0.9rem;
+            text-align: center;
+        }
+
+        .srq-card-val { font-size: 1.5rem; font-weight: 700; color: var(--text); line-height: 1; }
+        .srq-card-val.c-blue { color: var(--v2); }
+        .srq-card-val.c-green { color: var(--v1); }
+        .srq-card-val.c-accent { color: var(--accent); }
+        .srq-card-label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; color: var(--text-dim); margin-top: 0.25rem; }
+
+        /* Claims */
+        .claims-list { display: flex; flex-direction: column; gap: 0.85rem; }
+
+        .claim-card {
+            background: var(--card);
+            border: 1px solid var(--border-soft);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .claim-card-header {
+            padding: 0.7rem 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--border-soft);
+        }
+
+        .claim-type-tag { font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-dim); }
+        .claim-permalink { font-size: 0.65rem; color: var(--text-dim); text-decoration: none; margin-left: auto; }
+        .claim-permalink:hover { color: var(--accent); }
+
+        .claim-card-body { padding: 0.9rem 1rem; }
+
+        .claim-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            font-style: italic;
+            color: var(--text);
+            margin-bottom: 0.6rem;
+        }
+
+        .claim-explanation {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            margin-bottom: 0.65rem;
+        }
+
+        .claim-conflicting {
+            font-size: 0.82rem;
+            color: var(--v4);
+            background: var(--v4-bg);
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            margin-bottom: 0.65rem;
+        }
+
+        /* Sources */
+        .sources-section { margin-bottom: 0.75rem; }
+        .sources-header { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 0.4rem; }
+
+        .sources-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+        }
+
+        .src-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.75rem;
+            padding: 3px 9px;
+            border-radius: 4px;
+            background: var(--surface-2);
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            text-decoration: none;
+            transition: all 0.15s;
+        }
+        a.src-chip { cursor: pointer; }
+        a.src-chip:hover { color: var(--accent); border-color: var(--accent); }
+        .src-chip .src-link-icon { font-size: 0.6rem; opacity: 0.6; }
+        a.src-chip:hover .src-link-icon { opacity: 1; }
+        .src-chip .src-date { font-size: 0.6rem; opacity: 0.55; margin-left: 0.15rem; }
+
+        .src-chip.sl  { border-color: #1d3a6e; }
+        .src-chip.slc { border-color: #1a3058; }
+        .src-chip.sc  { border-color: #2a2d3e; }
+        .src-chip.src { border-color: #3a2010; }
+        .src-chip.sr  { border-color: #3a1010; }
+
+        .bias-tag {
+            font-size: 0.62rem;
+            padding: 0 4px;
+            border-radius: 2px;
+            font-weight: 600;
+        }
+        .bias-tag.bl  { background: #1d2d50; color: var(--bias-l); }
+        .bias-tag.blc { background: #1a2840; color: var(--bias-lc); }
+        .bias-tag.bc  { background: #1e2025; color: var(--bias-c); }
+        .bias-tag.brc { background: #2a1808; color: var(--bias-rc); }
+        .bias-tag.br  { background: #2a0808; color: var(--bias-r); }
+
+        /* Scores */
+        .claim-scores {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1rem;
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            padding-top: 0.5rem;
+            border-top: 1px solid var(--border-soft);
+        }
+
+        .score-kv { display: flex; gap: 0.25rem; }
+        .score-k { color: var(--text-dim); }
+        .score-v { color: var(--text-muted); font-weight: 600; }
+
+        /* CVS badges */
+        .cvs-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.2rem;
+            padding: 3px 9px;
+            border-radius: 4px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .cvs-V1 { background: var(--v1-bg); color: var(--v1); }
+        .cvs-V2 { background: var(--v2-bg); color: var(--v2); }
+        .cvs-V3 { background: var(--v3-bg); color: var(--v3); }
+        .cvs-V4 { background: var(--v4-bg); color: var(--v4); }
+        .cvs-V5 { background: var(--v5-bg); color: var(--v5); border: 1px dashed #333; }
+
+        .cvs-dot { width: 6px; height: 6px; border-radius: 50%; }
+        .cvs-dot-V1 { background: var(--v1); }
+        .cvs-dot-V2 { background: var(--v2); }
+        .cvs-dot-V3 { background: var(--v3); }
+        .cvs-dot-V4 { background: var(--v4); }
+        .cvs-dot-V5 { background: var(--v5); }
+
+        /* ── Footer ──────────────────────────────────────── */
+        .site-footer {
+            border-top: 1px solid var(--border);
+            background: var(--surface);
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .footer-brand { font-size: 1.4rem; }
+        .footer-disclaimer { font-size: 0.7rem; color: var(--text-dim); flex: 1; text-align: center; padding: 0 1rem; }
+        .footer-nav { display: flex; gap: 1rem; }
+        .footer-nav a { font-size: 0.74rem; color: var(--text-muted); text-decoration: none; }
+        .footer-nav a:hover { color: var(--accent); }
+
+        @media (max-width: 640px) {
+            .article-wrap { padding: 1.25rem 1rem 2rem; }
+            .story-headline { font-size: 1.35rem; }
+            .srq-breakdown { grid-template-columns: 1fr 1fr; }
+            .site-footer { flex-direction: column; text-align: center; }
+            .footer-disclaimer { padding: 0; }
+        }
+    </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="back-link" href="../../index.html">December 31, 2026</a>
+        <div class="header-brand-sm brand-wordmark">
+            <span class="brand-thread">Thread</span><span class="brand-rok">RoK</span>
+        </div>
+    </div>
+</header>
+
+
+<div class="article-wrap">
+
+    <div class="story-category">CLIMATE_ENERGY</div>
+    <h1 class="story-headline">Rose Parade Postponed for First Time in Its History</h1>
+
+    <div class="story-meta-row">
+        <span class="story-meta-item">2026-12-31</span>
+        <span class="story-meta-item"><strong>7</strong> outlets</span>
+        
+        <span class="story-meta-item srq-inline">
+            SRQ
+            <div class="srq-track-sm">
+                <div class="srq-fill-sm" style="width:76.0%"></div>
+            </div>
+            <strong>0.76</strong>
+        </span>
+        
+        
+        
+        
+        <span class="cvs-badge cvs-V2"><span class="cvs-dot cvs-dot-V2"></span>V2×21</span>
+        
+        
+        <span class="cvs-badge cvs-V5"><span class="cvs-dot cvs-dot-V5"></span>V5×3</span>
+    </div>
+
+    
+    <div class="key-stat-box">7 articles · SRQ 0.755</div>
+    
+
+    
+    <p class="story-brief">A major storm system forced the postponement of the Rose Parade on New Year&#39;s Day, the first weather-related cancellation in the event&#39;s more than 130-year history.</p>
+    
+
+    
+    
+    <div class="section-title">Full Narration</div>
+    <p class="narration-block">For the first time in its history, the Rose Parade did not run on New Year&#39;s Day. A major storm system hit Southern California hard enough to force organizers to postpone the event entirely. The parade has run since 1890, through wars, recessions, and a pandemic, and this is the first weather cancellation on record. Here&#39;s the context: California storms have intensified in severity over recent winters, but the Rose Parade route through Pasadena had always gone ahead. The postponement signals conditions that organizers judged too dangerous for the crowds and floats that typically line Colorado Boulevard. A rescheduled date has not been formally confirmed as of this broadcast. The parade&#39;s organizers, the Pasadena Tournament of Roses, are expected to announce next steps once the storm system clears the region.</p>
+    
+
+    
+    
+    <div class="section-title">Source Bias Distribution</div>
+    <div class="bias-section">
+        <div class="bias-bar-full">
+            
+            
+            
+            
+            
+            
+            <div class="bseg blc" style="flex:2"
+                 title="Lean Left: 2">
+                Lean Left (2)
+            </div>
+            
+            
+            
+            
+            <div class="bseg bc" style="flex:4"
+                 title="Center: 4">
+                Center (4)
+            </div>
+            
+            
+            
+            
+            
+            
+            
+            <div class="bseg br" style="flex:1"
+                 title="Right: 1">
+                Right (1)
+            </div>
+            
+            
+            
+            
+            
+        </div>
+        <div class="bias-legend">
+            
+            
+            
+            
+            
+            
+            <div class="bias-legend-item">
+                <div class="bias-dot" style="background:var(--bias-lc)"></div>
+                <span>Lean Left: 2</span>
+            </div>
+            
+            
+            
+            
+            <div class="bias-legend-item">
+                <div class="bias-dot" style="background:var(--bias-c)"></div>
+                <span>Center: 4</span>
+            </div>
+            
+            
+            
+            
+            
+            
+            
+            <div class="bias-legend-item">
+                <div class="bias-dot" style="background:var(--bias-r)"></div>
+                <span>Right: 1</span>
+            </div>
+            
+            
+            
+            
+            
+        </div>
+    </div>
+    
+
+    
+    
+    <div class="section-title">Source Quality Metrics</div>
+    <div class="srq-breakdown">
+        <div class="srq-card">
+            <div class="srq-card-val c-accent">0.76</div>
+            <div class="srq-card-label">Story SRQ</div>
+        </div>
+        <div class="srq-card">
+            <div class="srq-card-val c-blue">0.50</div>
+            <div class="srq-card-label">Avg Bias Diversity</div>
+        </div>
+        <div class="srq-card">
+            <div class="srq-card-val c-green">0.76</div>
+            <div class="srq-card-label">Avg Factuality</div>
+        </div>
+        <div class="srq-card">
+            <div class="srq-card-val">7</div>
+            <div class="srq-card-label">Outlets</div>
+        </div>
+    </div>
+    
+
+    
+    
+    <div class="section-title">24 Claims Analyzed</div>
+    <div class="claims-list">
+        
+        <div class="claim-card" id="claim-42378">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42378">#42378</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade has been postponed from New Year&#39;s Day.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42379">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42379">#42379</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade was postponed due to a storm.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42380">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42380">#42380</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;This was the first time the Rose Parade was halted due to weather.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42381">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42381">#42381</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade has been postponed for the first time in its history.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42382">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42382">#42382</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade has been postponed.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42383">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42383">#42383</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;A powerful California storm forced a delay of the New Year&#39;s Day Rose Parade.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42384">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42384">#42384</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;Officials postponed the Rose Parade due to the storms.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42385">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42385">#42385</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The parade is being rescheduled to Saturday.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42386">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42386">#42386</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade has a 137-year history.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42387">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42387">#42387</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The postponement was forced by the storm.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42388">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42388">#42388</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;A powerful storm is affecting Southern California.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42389">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">attributional</span>
+                <a class="claim-permalink" href="#claim-42389">#42389</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The National Weather Service forecasted extreme rainfall amounts potentially bringing life-threatening flash flooding for coastal southern California.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42390">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42390">#42390</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;Pasadena organizers announced the postponement on Wednesday.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42392">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42392">#42392</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade is typically held on New Year&#39;s Day.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42393">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42393">#42393</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;A powerful storm is bringing heavy rain, strong winds and flood risks to California.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42391">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V5">
+                    <span class="cvs-dot cvs-dot-V5"></span>
+                    V5 Unverified
+                </span>
+                <span class="claim-type-tag">predictive</span>
+                <a class="claim-permalink" href="#claim-42391">#42391</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;A potentially life-threatening storm is predicted to hit the Los Angeles area.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Unverified — insufficient evidence to assess</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42394">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V5">
+                    <span class="cvs-dot cvs-dot-V5"></span>
+                    V5 Unverified
+                </span>
+                <span class="claim-type-tag">predictive</span>
+                <a class="claim-permalink" href="#claim-42394">#42394</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The organizers are planning to hold the parade on January 2.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Unverified — insufficient evidence to assess</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42395">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42395">#42395</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;This delay of the Rose Parade is unprecedented.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42396">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">attributional</span>
+                <a class="claim-permalink" href="#claim-42396">#42396</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Pasadena Tournament of Roses stated its goal is to have the parade on Saturday, January 2.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42397">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">attributional</span>
+                <a class="claim-permalink" href="#claim-42397">#42397</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Pasadena Tournament of Roses is not yet able to confirm the parade date.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42398">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42398">#42398</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;California has experienced a series of storms battering the state through New Years&#39; Day.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42399">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V5">
+                    <span class="cvs-dot cvs-dot-V5"></span>
+                    V5 Unverified
+                </span>
+                <span class="claim-type-tag">predictive</span>
+                <a class="claim-permalink" href="#claim-42399">#42399</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;Heavy rain and dangerous winds are expected throughout southern California.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Unverified — insufficient evidence to assess</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42400">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42400">#42400</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Rose Parade has taken place nearly every January 1st in Pasadena since an unspecified date.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="claim-card" id="claim-42401">
+            <div class="claim-card-header">
+                <span class="cvs-badge cvs-V2">
+                    <span class="cvs-dot cvs-dot-V2"></span>
+                    V2 Corroborated
+                </span>
+                <span class="claim-type-tag">factual</span>
+                <a class="claim-permalink" href="#claim-42401">#42401</a>
+            </div>
+
+            <div class="claim-card-body">
+                <p class="claim-text">&ldquo;The Pasadena Tournament of Roses is the organizing body of the parade.&rdquo;</p>
+
+                
+                <p class="claim-explanation">Corroborated — 6 independent sources across 2 bias categories</p>
+                
+
+                
+
+                
+                <div class="sources-section">
+                    <div class="sources-header">Sources (6)</div>
+                    <div class="sources-grid">
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade" target="_blank" rel="noopener noreferrer"
+                           title="Center · very-high">
+                            pbs.org
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            bbc.co.uk
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer"
+                           title="Center · high">
+                            dw.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip sc" href="https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/" target="_blank" rel="noopener noreferrer"
+                           title="Center · mostly-factual">
+                            thehill.com
+                            <span class="bias-tag bc">C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theverge.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/31</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a class="src-chip slc" href="https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm" target="_blank" rel="noopener noreferrer"
+                           title="Lean Left · high">
+                            theguardian.com
+                            <span class="bias-tag blc">L-C</span>
+                            <span class="src-date">12/30</span>
+                            <span class="src-link-icon">↗</span>
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+                
+
+                <div class="claim-scores">
+                    <span class="score-kv"><span class="score-k">SRQ</span><span class="score-v">0.673</span></span>
+                    <span class="score-kv"><span class="score-k">Bias spread</span><span class="score-v">2/5 categories</span></span>
+                    <span class="score-kv"><span class="score-k">Factuality avg</span><span class="score-v">0.76</span></span>
+                    <span class="score-kv"><span class="score-k">Bias diversity</span><span class="score-v">0.50</span></span>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    <div style="margin-top:2.5rem;padding:1rem 1.25rem;background:var(--accent-dim);border:1px solid #1e3a5e;border-radius:8px;">
+        <p style="font-size:0.82rem;color:#8ab4e0;line-height:1.6;">
+            <strong style="color:var(--accent)">SRQ</strong> (Source Reporting Quality) measures journalism quality.
+            <strong style="color:var(--v1)">CVS</strong> (Claim Verification Status) measures truth.
+            These are never combined.
+            <a href="None" style="color:var(--accent);text-decoration:none;">Full methodology &#8594;</a>
+        </p>
+    </div>
+
+</div>
+
+<footer class="site-footer">
+    <div class="footer-brand brand-wordmark">
+        <span class="brand-thread">Thread</span><span class="brand-rok">RoK</span>
+    </div>
+    <p class="footer-disclaimer">
+        AI-assisted. Claims verified via automated source analysis. Bias ratings from Media Bias / Fact Check.
+    </p>
+    <nav class="footer-nav">
+        <a href="https://threadrok.github.io/evidence/">All Episodes</a>
+        <a href="None">Methodology</a>
+        <a href="https://youtube.com/@threadrok">YouTube</a>
+    </nav>
+</footer>
+
+</body>
+</html>
